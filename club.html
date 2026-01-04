@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Clubs</title>
+
+    <style>
+        body {
+            background: #B7C9E2;
+        }
+
+        .navbar-custom {
+            background-color: #5d9ed0;
+        }
+
+        .navbar-custom, .navbar-brand,
+        .navbar-custom, .nav-link {
+            color: white;
+        }
+
+        .navbar-custom .nav-link:hover {
+            font-weight: bold;
+            color: white;
+        }
+
+        .school-icon {
+            font-size: 1rem;
+            color: #f8f9fa;
+            margin: auto;
+            margin-right: 5px;
+        }
+
+        .line {
+            width: 800px;
+            height: 4px;
+            background-color: #5991c5;
+            margin: 10px auto;
+        }
+
+        p{
+            text-align: left;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        button{
+            width: 800px;
+            padding: 10px;
+            background-color: #2e68e4;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 3px;
+        }
+
+        button:hover{
+            background-color: #2435cc5d;
+        }
+
+        select{
+            background-color: #a4dbff;
+            border-radius: 5px;
+            box-sizing: border-box;
+            color: #102c61;
+            font-weight: bold;
+            text-align: left;
+            padding: 5px;
+            width: 800px;
+        }
+
+        #information{
+            background-color: #acbace;
+            padding: 10px;
+            font-weight: normal;
+            color: black;
+            width: 800px;
+            font-size: 15px;
+            font-family: monospace;
+            border-left: 4px solid #102c61;
+            border-radius: 4px;
+        }
+
+        .container-info{
+            display: flex;
+            justify-content: center;
+        }
+    </style>
+
+</head>
+<body>
+<body>
+<!--Navbar-->
+    <nav class="navbar navbar-expand-lg navbar-custom">
+        <div class="container">
+            <i class="fas fa-school school-icon"></i>
+            <a class="navbar-brand" href="index.html">OB Montessori Center</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="calculator.html">Grade calculator</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="club.html">Clubs</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<br>
+
+<div class="club-infos text-center">
+    <h1 style="font-weight: bold; font-family: 'Times New Roman', Times, serif;">School Club Information</h1>
+    <div class="line">
+        <p>Select a club: </p>
+    </div>
+    
+    <br>
+    
+    <div class="club-options">
+        <select name="clubs" id="clubs">
+            <option value="commarts" style="font-weight: bold;">Communication and Arts Club / CommArts</option>
+            <option value="robotics" style="font-weight: bold;">Robotics Club</option>
+            <option value="glee" style="font-weight: bold;">Glee Club</option>
+            <option value="math" style="font-weight: bold;">Math Club</option>
+            <option value="science" style="font-weight: bold;">Science Club</option>
+            <option value="hellfire" style="font-weight: bold;">Hellfire Club (Stranger things)</option>
+        </select>
+    </div>
+    
+    <br>
+
+    <button py-click="club">Show Club Information</button>
+    
+    <div class="container-info">
+        <p id="information"></p>
+    </div> 
+</div>
+
+<script type="py" src="club.py"></script>
+
+</body>
+</html>
